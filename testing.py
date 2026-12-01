@@ -3,4 +3,4 @@ def calculateNumber(number1,number2):
     return result
 
 result = calculateNumber(2,3)
-print(result)
+print("result = {}".format(result))
